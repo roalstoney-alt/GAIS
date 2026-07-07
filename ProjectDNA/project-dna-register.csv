@@ -1,0 +1,2 @@
+id,date,project,type,status,decision,evidence,related_rfc,related_kar
+DNA-20260707-001,2026-07-07,GAIS v1.0,Standard,Approved,Initialize Project DNA as mandatory GAIS module,GAIS v1.0 draft,RFC-0000,KAR-20260707-001

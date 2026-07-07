@@ -1,0 +1,2 @@
+id,date,sprint,type,asset,scope,validation_status,source,related_project_dna
+KAR-20260707-001,2026-07-07,Sprint 0,Decision Principle,Every GAIS sprint must register reusable knowledge,All GAIS implementations,Proposed,GAIS v1.0 draft,DNA-20260707-001

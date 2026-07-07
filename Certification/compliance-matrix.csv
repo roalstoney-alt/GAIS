@@ -1,0 +1,12 @@
+check_id,check,required,status,evidence
+OEI-01,Solves a real user problem,yes,pending,
+OEI-02,Preserves future extension points,yes,pending,
+OEI-03,Avoids irreversible architecture,yes,pending,
+OEI-04,Reuses existing capability,yes,pending,
+OEI-05,Preserves decision history,yes,pending,
+OEI-06,Follows open standard principles,yes,pending,
+OEI-07,Supports global deployment,yes,pending,
+OEI-08,Preserves evidence chain,yes,pending,
+GAIS-01,Investment ready,yes,pending,
+GAIS-02,Updates Project DNA,yes,pending,
+GAIS-03,Updates KAR,yes,pending,
